@@ -1,0 +1,34 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/chatbot.service.test.js",
+    "test:manual": "node tests/manual-test-runner.js",
+    "test:chatbot": "node tests/manual-test-runner.js",
+    "test:integration": "node tests/chatbot.integration.test.js",
+    "test:all": "npm run test && npm run test:manual && npm run test:integration",
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/inference": "^3.15.0",
+    "@supabase/supabase-js": "^2.49.8",
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "morgan": "^1.10.0",
+    "nodemon": "^3.1.10",
+    "normalize-text": "^2.6.0",
+    "translate": "^3.0.1",
+    "vader-sentiment": "^1.1.3"
+  }
+}
